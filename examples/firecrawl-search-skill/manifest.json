@@ -1,0 +1,59 @@
+{
+  "tool": "docs2skill",
+  "generated_at": "2026-12-19",
+  "name": "firecrawl-search",
+  "pages": [
+    {
+      "url": "https://docs.firecrawl.dev/features/search",
+      "title": "Search",
+      "status": 200,
+      "chars": 350968,
+      "stored_chars": 120000,
+      "sha256_16": "bb9e080a59e38195",
+      "file": "sources/features-search.md",
+      "security": {
+        "html_comments": 0,
+        "invisible_chars": 0,
+        "suspicious": [],
+        "unsafe_commands": []
+      }
+    },
+    {
+      "url": "https://docs.firecrawl.dev/features/alexandria",
+      "title": "Alexandria",
+      "status": 200,
+      "chars": 138991,
+      "stored_chars": 120000,
+      "sha256_16": "39609706f0d9c8fb",
+      "file": "sources/features-alexandria.md",
+      "security": {
+        "html_comments": 0,
+        "invisible_chars": 0,
+        "suspicious": [],
+        "unsafe_commands": []
+      }
+    },
+    {
+      "url": "https://docs.firecrawl.dev/features/developer",
+      "title": "Developer Index",
+      "status": 200,
+      "chars": 98165,
+      "stored_chars": 98165,
+      "sha256_16": "147a1f578f8087c3",
+      "file": "sources/features-developer.md",
+      "security": {
+        "html_comments": 0,
+        "invisible_chars": 0,
+        "suspicious": [],
+        "unsafe_commands": []
+      }
+    }
+  ],
+  "errors": [],
+  "security": {
+    "html_comments": 0,
+    "invisible_chars": 0,
+    "suspicious": [],
+    "unsafe_commands": []
+  }
+}
